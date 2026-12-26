@@ -89,11 +89,21 @@ def main() -> int:
     commands = parser.add_subparsers(dest="command", required=True)
     inspect_parser = commands.add_parser("inspect", help="extract and chunk without uploading")
     inspect_parser.add_argument("--page", help="print the chunks of one page, e.g. apple-2026:35")
-    commands.add_parser("ingest", help="download, extract, embed and upload; safe to re-run")
+    ingest_parser = commands.add_parser(
+        "ingest", help="download, extract, embed and upload; safe to re-run"
+    )
+    ingest_parser.add_argument(
+        "--only", nargs="+", metavar="REPORT", help="index just these reports, removing the others"
+    )
     args = parser.parse_args()
     try:
         if args.command == "ingest":
-            ingest(load_manifest())
+            reports = load_manifest()
+            if args.only:
+                if unknown := set(args.only) - {r.id for r in reports}:
+                    parser.error(f"unknown reports: {', '.join(sorted(unknown))}")
+                reports = [r for r in reports if r.id in args.only]
+            ingest(reports)
         else:
             inspect(load_manifest(), args.page)
     except QuotaError as error:

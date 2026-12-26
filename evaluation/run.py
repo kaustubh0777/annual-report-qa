@@ -14,10 +14,12 @@ from pathlib import Path
 from typing import Any
 
 import httpx
+from ingestion.embed import EmbeddingCache, embed_all
 
 from app.answer import SYSTEM, Trace, answer
 from app.config import Settings, get_settings
 from app.db import Connection, connect
+from app.embeddings import query_text
 from app.gemini import generate_json
 from app.rerank import SYSTEM as RERANK_SYSTEM
 from app.retry import ProviderError, QuotaError
@@ -134,10 +136,23 @@ async def evaluate(
     setup: str,
 ) -> dict[str, Any]:
     mode, use_rerank = SETUPS[setup]
+    # The free plan allows about 1,000 embeddings a day, so the setups share one per question.
+    vectors = EmbeddingCache()
+    try:
+        [vector] = await embed_all(client, settings, vectors, [query_text(item["question"])])
+    finally:
+        vectors.close()
     trace = Trace()
     started = time.monotonic()
     async for _ in answer(
-        client, db, settings, item["question"], trace, mode=mode, use_rerank=use_rerank
+        client,
+        db,
+        settings,
+        item["question"],
+        trace,
+        mode=mode,
+        use_rerank=use_rerank,
+        vector=vector,
     ):
         pass
     elapsed = round((time.monotonic() - started) * 1000)

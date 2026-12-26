@@ -69,10 +69,11 @@ async def retrieve(
     reports: list[str] | None = None,
     mode: Mode = "hybrid",
     use_rerank: bool = True,
+    vector: list[float] | None = None,
 ) -> list[Passage]:
+    """Find the passages to answer from. Pass a vector to reuse an earlier embedding."""
     started = monotonic()
-    vector: list[float] | None = None
-    if mode != "sparse":
+    if mode != "sparse" and vector is None:
         try:
             vector = (await embed(client, settings, [query_text(question)], budget=6, attempts=3))[
                 0
@@ -107,10 +108,19 @@ async def answer(
     reports: list[str] | None = None,
     mode: Mode = "hybrid",
     use_rerank: bool = True,
+    vector: list[float] | None = None,
 ) -> AsyncIterator[Event]:
     """Yield events: sources, then checked sentences, then the outcome."""
     passages = await retrieve(
-        client, db, settings, question, trace, reports=reports, mode=mode, use_rerank=use_rerank
+        client,
+        db,
+        settings,
+        question,
+        trace,
+        reports=reports,
+        mode=mode,
+        use_rerank=use_rerank,
+        vector=vector,
     )
     if not passages or trace.best_grade == 0:
         trace.outcome = "not_found"
