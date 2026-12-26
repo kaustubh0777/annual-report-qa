@@ -1,11 +1,23 @@
 RUN = cd backend && PYTHONPATH=.:.. uv run python -m
 
-.PHONY: ingest inspect check eval
+.PHONY: ingest inspect check eval samples dev
 ingest: ## Rebuild the whole search index. Safe to re-run
 	$(RUN) ingestion.cli ingest
 
 eval: ## Run the evaluation. Resumes where it stopped
 	$(RUN) evaluation.run
+
+samples: ## Save fresh answers to the example questions
+	$(RUN) evaluation.samples
+
+dev: ## Run the app on this computer at http://localhost:3000
+	@$(MAKE) -j2 dev-api dev-web
+
+.PHONY: dev-api dev-web
+dev-api:
+	cd backend && uv run uvicorn main:app --reload --port 8000
+dev-web:
+	cd frontend && npm run dev
 
 inspect: ## Extract and chunk the reports without uploading anything
 	$(RUN) ingestion.cli inspect
