@@ -1,0 +1,774 @@
+[
+  {
+    "id": 1,
+    "question": "What were Apple's total net sales in fiscal 2026?",
+    "expected": "$478,834 million (about $478.8 billion)",
+    "values": [
+      [
+        "478,834",
+        "478.8"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          28,
+          29,
+          35,
+          42,
+          56
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 2,
+    "question": "How much revenue did Apple make from the iPhone in fiscal 2026?",
+    "expected": "$254,098 million",
+    "values": [
+      [
+        "254,098",
+        "254.1"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          29,
+          42
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 3,
+    "question": "How many people work at Apple?",
+    "expected": "About 167,000 full-time equivalent employees",
+    "values": [
+      [
+        "167,000"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          8
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 4,
+    "question": "How many of its own shares did Apple buy back in 2026, and for how much?",
+    "expected": "297 million shares for $85.8 billion",
+    "values": [
+      [
+        "297"
+      ],
+      [
+        "85.8"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          52
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 5,
+    "question": "What was the gross margin percentage of Apple's Services business in 2026?",
+    "expected": "76.2%",
+    "values": [
+      [
+        "76.2"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          30
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 6,
+    "question": "Why did Apple's sales in Greater China rise in 2026?",
+    "expected": "Mainly higher net sales of iPhone and Mac, helped by the stronger renminbi",
+    "values": [
+      [
+        "iPhone"
+      ],
+      [
+        "Mac"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          28
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 7,
+    "question": "What was Apple's effective tax rate for 2026?",
+    "expected": "17.0%",
+    "values": [
+      [
+        "17.0%",
+        "17%"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          31
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 8,
+    "question": "What was Alphabet's total revenue in 2025?",
+    "expected": "$402,836 million (about $402.8 billion)",
+    "values": [
+      [
+        "402,836",
+        "402.8"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          33,
+          34,
+          50,
+          61,
+          88
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 9,
+    "question": "How much operating income did Google Cloud earn in 2025?",
+    "expected": "$13,910 million",
+    "values": [
+      [
+        "13,910",
+        "13.9"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          37,
+          88
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 10,
+    "question": "What was Alphabet's headcount at the end of 2025?",
+    "expected": "190,820 employees",
+    "values": [
+      [
+        "190,820"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          8,
+          34
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 11,
+    "question": "How much did Alphabet spend on capital expenditures in 2025?",
+    "expected": "$91.4 billion",
+    "values": [
+      [
+        "91.4",
+        "91,4"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          34,
+          39,
+          53
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 12,
+    "question": "What price did Alphabet agree to pay for the cloud security company Wiz?",
+    "expected": "$32.0 billion, in cash",
+    "values": [
+      [
+        "32.0",
+        "32 billion"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          34,
+          41,
+          75
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 13,
+    "question": "How large was the European Commission fine that Alphabet accrued in the third quarter of 2025?",
+    "expected": "$3.5 billion",
+    "values": [
+      [
+        "3.5"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          36,
+          78
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 14,
+    "question": "What was NVIDIA's revenue in fiscal year 2026?",
+    "expected": "$215,938 million (about $215.9 billion)",
+    "values": [
+      [
+        "215,938",
+        "215.9"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          23,
+          27,
+          58,
+          64,
+          125,
+          139,
+          165,
+          166,
+          167
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 15,
+    "question": "What charge did NVIDIA take because of the H20 export licence requirement?",
+    "expected": "$4.5 billion, for excess inventory and purchase obligations",
+    "values": [
+      [
+        "4.5"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          98,
+          114,
+          124,
+          125,
+          129
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 16,
+    "question": "How many employees did NVIDIA have at the end of fiscal year 2026, and in how many countries?",
+    "expected": "About 42,000 employees in 38 countries",
+    "values": [
+      [
+        "42,000"
+      ],
+      [
+        "38"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          99
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 17,
+    "question": "What share of NVIDIA's fiscal 2026 revenue came from its largest direct customer?",
+    "expected": "22%",
+    "values": [
+      [
+        "22%"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          111,
+          129,
+          166
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 18,
+    "question": "What is the ratio of the NVIDIA CEO's pay to the median employee's pay for fiscal 2026?",
+    "expected": "129 to 1",
+    "values": [
+      [
+        "129"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          74
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 19,
+    "question": "How much gaming revenue did NVIDIA report in fiscal 2026?",
+    "expected": "$16,042 million",
+    "values": [
+      [
+        "16,042",
+        "16.0"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "nvidia-2026",
+        "pages": [
+          167
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 20,
+    "question": "How many vehicles did Tesla deliver in 2025?",
+    "expected": "About 1.64 million consumer vehicles",
+    "values": [
+      [
+        "1.64"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          34
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 21,
+    "question": "How much energy storage did Tesla deploy in 2025?",
+    "expected": "46.7 GWh",
+    "values": [
+      [
+        "46.7"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          34
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 22,
+    "question": "What was Tesla's worldwide employee headcount at the end of 2025?",
+    "expected": "134,785",
+    "values": [
+      [
+        "134,785"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          14
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 23,
+    "question": "What did Tesla earn from selling automotive regulatory credits in 2025?",
+    "expected": "$1,993 million",
+    "values": [
+      [
+        "1,993",
+        "1.99"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          40,
+          53,
+          58
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 24,
+    "question": "How many bitcoin did Tesla hold at the end of 2025?",
+    "expected": "11,509",
+    "values": [
+      [
+        "11,509"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          73
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 25,
+    "question": "How much does Tesla expect to spend on capital expenditures in 2026?",
+    "expected": "More than $20 billion",
+    "values": [
+      [
+        "20 billion"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          36
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 26,
+    "question": "What were The Coca-Cola Company's net operating revenues in 2025?",
+    "expected": "$47,941 million",
+    "values": [
+      [
+        "47,941",
+        "47.9"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          47,
+          63,
+          78,
+          118,
+          119
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 27,
+    "question": "How many employees did Coca-Cola have at the end of 2025?",
+    "expected": "About 65,900",
+    "values": [
+      [
+        "65,900"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          12
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 28,
+    "question": "How much did Coca-Cola spend on advertising in 2025?",
+    "expected": "$5.4 billion",
+    "values": [
+      [
+        "5.4",
+        "5,4"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          49
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 29,
+    "question": "What dividend per share did Coca-Cola pay for 2025?",
+    "expected": "$2.04 per share",
+    "values": [
+      [
+        "2.04"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          57,
+          67
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 30,
+    "question": "Which four countries outside the United States are Coca-Cola's largest by unit case volume?",
+    "expected": "Mexico, China, Brazil and India",
+    "values": [
+      [
+        "Mexico"
+      ],
+      [
+        "China"
+      ],
+      [
+        "Brazil"
+      ],
+      [
+        "India"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          7
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 31,
+    "question": "Who spent more on research and development in their latest fiscal year, Apple or Alphabet?",
+    "expected": "Alphabet ($61,087 million) spent more than Apple ($45,765 million)",
+    "values": [
+      [
+        "Alphabet"
+      ],
+      [
+        "45,765",
+        "45.8"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "apple-2026",
+        "pages": [
+          30,
+          35,
+          55
+        ]
+      },
+      {
+        "report": "alphabet-2025",
+        "pages": [
+          36,
+          50
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 32,
+    "question": "Compare the 2025 net income of Tesla and Coca-Cola.",
+    "expected": "Tesla $3,794 million and Coca-Cola $13,107 million (both attributable to shareholders)",
+    "values": [
+      [
+        "3,794",
+        "3.8",
+        "3,855",
+        "3.86"
+      ],
+      [
+        "13,107",
+        "13.1",
+        "13,137"
+      ]
+    ],
+    "evidence": [
+      {
+        "report": "tesla-2025",
+        "pages": [
+          53,
+          55,
+          65
+        ]
+      },
+      {
+        "report": "coca-cola-2025",
+        "pages": [
+          63,
+          64,
+          66,
+          67,
+          108
+        ]
+      }
+    ],
+    "verified": false
+  },
+  {
+    "id": 33,
+    "question": "What salary did Apple pay its CEO in 2026?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 34,
+    "question": "How many iPhone units did Apple sell in fiscal 2026?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 35,
+    "question": "What was Microsoft's total revenue in 2025?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 36,
+    "question": "What price did Google pay to buy YouTube?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 37,
+    "question": "What is the starting price of a Tesla Model Y?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 38,
+    "question": "What revenue does NVIDIA forecast for fiscal year 2028?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 39,
+    "question": "What ingredients are in the secret Coca-Cola formula?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  },
+  {
+    "id": 40,
+    "question": "How many passengers rode in Tesla Robotaxis in 2025?",
+    "expected": null,
+    "values": [],
+    "evidence": [],
+    "verified": false
+  }
+]
