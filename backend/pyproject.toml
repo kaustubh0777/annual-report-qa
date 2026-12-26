@@ -1,0 +1,53 @@
+[project]
+name = "annual-report-qa"
+version = "0.1.0"
+description = "Questions and answers over annual reports, with page-level citations"
+requires-python = ">=3.13,<3.14"
+dependencies = [
+  "fastapi>=0.168.5",
+  "httpx>=0.29.0",
+  "psycopg[binary]>=3.3.11",
+  "pydantic>=2.14.4",
+  "pydantic-settings>=2.16.4",
+]
+
+[dependency-groups]
+# Laptop-only tools. Kept out of the deployed function.
+ingest = ["pdfplumber>=0.11.11"]
+dev = [
+  "mypy>=2.5.0",
+  "pixeltable-pgserver>=0.7.2",
+  "pytest>=9.2.0",
+  "pytest-asyncio>=1.5.0",
+  "ruff>=0.17.8",
+  "uvicorn>=0.58.0",
+]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "ingest"]
+
+[tool.pytest.ini_options]
+pythonpath = [".", ".."]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = ["integration: needs a real Postgres with pgvector"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101", "S105", "S106"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+
+[[tool.mypy.overrides]]
+module = ["pdfplumber.*", "pixeltable_pgserver.*"]
+ignore_missing_imports = true
