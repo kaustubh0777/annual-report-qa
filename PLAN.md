@@ -2,7 +2,7 @@
 
 Users ask questions about five public companies' annual reports and get answers in which every claim cites a company and page.
 
-Status: **waiting for approval**. No code has been written. Facts below were checked against official pages on 27 Dec 2026.
+Status: **approved** on 27 Dec 2026, with Neon and GitHub account `kaustubh0777`. Alphabet replaced Microsoft, whose site blocks automated downloads. Facts below were checked against official pages on 27 Dec 2026.
 
 ## 1. Decisions needed from you
 
@@ -23,7 +23,7 @@ What you give up is the Qdrant name on your CV, plus its built-in fusion. What y
 
 ### Decision 2: the five reports
 
-Proposed: the latest annual report (Form 10-K) from **Apple, Microsoft, NVIDIA, Tesla and Coca-Cola**. They are well known, cover different industries, and have comparable sections. In milestone 1 I will confirm that each has an official PDF and record its URL, fiscal year and checksum. If one does not, I will ask you before swapping it.
+Proposed: the latest annual report (Form 10-K) from **Apple, Alphabet, NVIDIA, Tesla and Coca-Cola**. They are well known, cover different industries, and have comparable sections. In milestone 1 I will confirm that each has an official PDF and record its URL, fiscal year and checksum. If one does not, I will ask you before swapping it.
 
 The PDFs stay out of git. A script downloads them from the source.
 

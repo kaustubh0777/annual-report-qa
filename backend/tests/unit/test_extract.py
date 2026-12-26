@@ -58,7 +58,13 @@ def test_words_on_one_baseline_share_a_line() -> None:
 
 @pytest.mark.parametrize(
     ("last", "label"),
-    [("32", "32"), ("Apple Inc. | 2026 Form 10-K | 32", "32"), ("2025", None), ("Total 32", None)],
+    [
+        ("32", "32"),
+        ("Apple Inc. | 2026 Form 10-K | 32", "32"),
+        ("45.", "45"),
+        ("2025", None),
+        ("Total 32", None),
+    ],
 )
 def test_printed_page_number(last: str, label: str | None) -> None:
     lines, found = split_footer([Line(["Body"], False), Line([last], False)])

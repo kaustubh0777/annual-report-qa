@@ -18,12 +18,13 @@ import pdfplumber
 from ingestion.manifest import ROOT, Report
 
 CACHE_DIR = ROOT / "data" / "cache"
-EXTRACT_VERSION = 1  # raise this when the output of this file changes
+EXTRACT_VERSION = 2  # raise this when the output of this file changes
 CELL_GAP = 0.9  # in font sizes; an ordinary space is about 0.3
 
 _NUMBER = re.compile(r"^[$€£¥]?\(?[$€£¥]?\d[\d,]*(\.\d+)?\)?%?\)?$")
 _BLANKS = {"—", "–", "-", "*", "N/A", "NM", "n/a"}
-_FOOTER = re.compile(r"^(?:.*\bForm 10-K\s*\|\s*)?(\d{1,3})$")
+_FOOTER = re.compile(r"^(?:.*\bForm 10-K\s*\|\s*)?(\d{1,3})\.?$")
+_RUNNING_HEADER = re.compile(r"^Table of Contents\b.{0,30}$", re.I)
 
 
 @dataclass
@@ -104,6 +105,9 @@ def _extract_range(path: str, numbers: list[int]) -> list[Page]:
         for number, page in zip(numbers, pdf.pages, strict=True):
             words = page.extract_words(extra_attrs=["fontname", "size"], use_text_flow=False)
             lines, label = split_footer([to_line(group) for group in group_lines(words)])
+            # Some filings repeat a "Table of Contents" link at the top of every page.
+            if lines and _RUNNING_HEADER.match(lines[0].text) and number > 5:
+                lines = lines[1:]
             pages.append(Page(number, label, lines))
             page.close()
     return pages
