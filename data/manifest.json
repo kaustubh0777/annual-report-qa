@@ -1,0 +1,52 @@
+[
+  {
+    "id": "apple-2026",
+    "company": "Apple",
+    "ticker": "AAPL",
+    "title": "Form 10-K, fiscal 2026",
+    "fiscal_year": 2026,
+    "period_end": "2026-09-26",
+    "url": "https://s2.q4cdn.com/470004039/files/doc_earnings/2026/q4/filing/10K-Q4-2026-as-filed.pdf",
+    "sha256": "f9a3e5b32cb7cbf2c44dc2faadc0edc9946ff0189499a2a543e6eaec2158bf5e",
+    "last_page": 66,
+    "unreadable_pages": []
+  },
+  {
+    "id": "nvidia-2026",
+    "company": "NVIDIA",
+    "ticker": "NVDA",
+    "title": "Annual Report, fiscal 2026",
+    "fiscal_year": 2026,
+    "period_end": "2026-01-25",
+    "url": "https://s201.q4cdn.com/141608511/files/doc_financials/2026/ar/2026-Annual-Report-Web.pdf",
+    "sha256": "0e725ba048221539dca3eb1a4e70febfcbb785e9afb96cd3ff0b035d7d734e5c",
+    "last_page": 174,
+    "unreadable_pages": [
+      128
+    ]
+  },
+  {
+    "id": "tesla-2025",
+    "company": "Tesla",
+    "ticker": "TSLA",
+    "title": "Form 10-K, fiscal 2025",
+    "fiscal_year": 2025,
+    "period_end": "2025-12-31",
+    "url": "https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf",
+    "sha256": "65dd654744c3d7cfad92dbee66706a6f7e808b59adbb213cdffcdedeb968135a",
+    "last_page": 106,
+    "unreadable_pages": []
+  },
+  {
+    "id": "coca-cola-2025",
+    "company": "Coca-Cola",
+    "ticker": "KO",
+    "title": "Form 10-K, fiscal 2025",
+    "fiscal_year": 2025,
+    "period_end": "2025-12-31",
+    "url": "https://investors.coca-colacompany.com/filings-reports/all-sec-filings/content/0001104659-26-028252/0001104659-26-028252.pdf",
+    "sha256": "bc0850ae87750ee78f3960e97cf3099a8b5488264ef5a431843042e7d9b47307",
+    "last_page": 139,
+    "unreadable_pages": []
+  }
+]

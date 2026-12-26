@@ -21,7 +21,7 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check . ../ingestion ../evaluation
       - run: uv run ruff format --check . ../ingestion ../evaluation
-      - run: uv run mypy .
+      - run: MYPYPATH=.. uv run mypy . ../ingestion
       - run: uv run pytest
   frontend:
     runs-on: ubuntu-latest
@@ -38,5 +38,5 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
       - run: npm ci
       - run: npm run lint
-      - run: npx tsc --noEmit
+      - run: npm run typecheck
       - run: npm run build
