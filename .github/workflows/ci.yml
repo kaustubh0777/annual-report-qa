@@ -21,7 +21,7 @@ jobs:
       - run: uv sync --locked
       - run: uv run ruff check . ../ingestion ../evaluation
       - run: uv run ruff format --check . ../ingestion ../evaluation
-      - run: MYPYPATH=.. uv run mypy . ../ingestion
+      - run: MYPYPATH=.. uv run mypy . ../ingestion ../evaluation
       - run: uv run pytest
   frontend:
     runs-on: ubuntu-latest
@@ -39,4 +39,7 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
+      - run: npm test
       - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
